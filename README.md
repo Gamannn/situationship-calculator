@@ -1,16 +1,57 @@
-# React + Vite
+# 💘 Situationship Probability Calculator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> “You’re not confused. It’s math.”
 
-Currently, two official plugins are available:
+A dramatic, emotionally unstable web app that calculates whether you are:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- 💘 Actually liked  
+- 🪑 Just a backup option  
+- 🛋 Speedrunning therapy  
 
-## React Compiler
+Built for the delusional. Powered by React.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🌐 Try It If You’re Brave
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+👉 https://situationship-calculator-theta.vercel.app/
+
+Enter your stats. Face the consequences.
+
+---
+
+## 🧠 What This App Judges You On
+
+- ⏱ How long they take to reply  
+- 💬 Who texts first (be honest)  
+- ❌ How often plans get cancelled  
+- 🤷 How frequently they say “We’ll see”  
+
+Then it calculates:
+
+- 💘 They Like You %
+- 🪑 Backup Option %
+- 🛋 Therapy Soon %
+- 📊 Your Emotional Delusion Percentile
+
+Because closure is expensive. This is free.
+
+---
+
+## 🛠 Tech Stack
+
+- React
+- Vite
+- Tailwind CSS
+- Framer Motion
+- Emotional instability
+
+---
+
+## 🚀 Run Locally (If You Want To Inspect The Chaos)
+
+```bash
+git clone https://github.com/your-username/situationship-calculator.git
+cd situationship-calculator
+npm install
+npm run dev
